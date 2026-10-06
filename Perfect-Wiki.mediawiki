@@ -47,4 +47,4 @@ X<sup>2</sup>
 | Void || False
 |}
 
-SMB<ref name="note1"a super note.</ref>.
+SMB<ref name="note1">a super note.</ref>.
