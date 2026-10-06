@@ -1,4 +1,4 @@
-== Heading ID == {{Anchor|custom-id}}
+== Heading ID == {{toto|custom-id}}
 
 == H2 ==
 
