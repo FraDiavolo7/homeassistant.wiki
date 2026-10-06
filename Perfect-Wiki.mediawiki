@@ -1,10 +1,10 @@
-== Titre avec ancre == {{Anchor|custom-id}}
+== Heading ID == {{Anchor|custom-id}}
 
-== Niveau 2 (H2) ==
+== H2 ==
 
-=== Niveau 3 (H3) ===
+=== H3 ===
 
-==== Niveau 4 (H4) ====
+==== H4 ====
 
 '''bold text'''
 
