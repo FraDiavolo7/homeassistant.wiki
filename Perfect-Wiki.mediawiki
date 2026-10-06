@@ -16,8 +16,6 @@
 
 <s>The world is flat.</s>
 
-{{blockquote |text=blockquote. |sign=author}}
-
 # First item
 # Second item
 
