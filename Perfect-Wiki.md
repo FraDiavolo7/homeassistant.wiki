@@ -6,27 +6,25 @@
 
 ==== Niveau 4 (H4) ====
 
-'''Texte en gras'''
+'''bold text'''
 
-''Texte en italique''
+''italicized text''
 
-'''''Texte en gras et italique'''''
+'''''bold italicized text'''''
 
-<code>code en ligne</code>
+<code>code</code>
 
-<s>Le monde est plat.</s>
+<s>The world is flat.</s>
 
-<mark>Texte surligné</mark>
+<mark>very important words</mark>
 
-{{blockquote |text=Ceci est une citation en bloc. |sign=Auteur de la citation}}
+{{blockquote |text=blockquote. |sign=author}}
 
-# Premier élément ordonné
-# Deuxième élément ordonné
+# First item
+# Second item
 
-* Premier élément non ordonné
-* Deuxième élément non ordonné
-
-; Terme : Définition du terme
+* First item
+* Second item
 
 H<sub>2</sub>O
 
@@ -34,31 +32,23 @@ X<sup>2</sup>
 
 ----
 
-[https://www.example.com Titre du lien externe]
+[https://www.example.com title]
 
 [[copy edit]]
 
-[[#custom-id|Ancre vers cet article]]
+[[#custom-id|Anchor]]
 
 [[Frog#Locomotion]]
 
 {{slink|Frog#Locomotion}}
 
-[[File:Wiki.png|thumb|Texte alternatif / Légende de l'image]]
+[[File:Wiki.png|thumb|alt text / Caption]]
 
 {| class="wikitable"
 |+ Titre du tableau
 ! Header !! Title
 |-
-| Rien || Non
+| Void || False
 |}
 
-<pre>
-Code source sur plusieurs lignes
-(Bloc pre)
-</pre>
-
-SMB<ref name="note1">une note super.</ref>.
-
-== Notes et références ==
-<references />
+SMB<ref name="note1"a super note.</ref>.
