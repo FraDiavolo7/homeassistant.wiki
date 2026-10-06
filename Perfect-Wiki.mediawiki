@@ -40,8 +40,6 @@ X<sup>2</sup>
 
 [[File:https://www.mickael-martin-nevot.com/_assets/images/logo/sypher-red.jpg|thumb|alt text / Caption]]
 
-[[Fichier:Nom_de_l_image.jpg|thumb|Description de l'image]]
-
 {| class="wikitable"
 |+ Titre du tableau
 ! Header !! Title
