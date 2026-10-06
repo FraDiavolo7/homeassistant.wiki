@@ -38,7 +38,7 @@ X<sup>2</sup>
 
 {{slink|Frog#Locomotion}}
 
-[[File:Wiki.png|thumb|alt text / Caption]]
+[[File:https://www.mickael-martin-nevot.com/_assets/images/logo/sypher-red.jpg|thumb|alt text / Caption]]
 
 {| class="wikitable"
 |+ Titre du tableau
