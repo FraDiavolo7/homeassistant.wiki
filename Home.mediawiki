@@ -1,1 +1,50 @@
-Welcome to the homeassistant wiki!
+== Heading ID == {{toto|custom-id}}
+
+== H2 ==
+
+=== H3 ===
+
+==== H4 ====
+
+'''bold text'''
+
+''italicized text''
+
+'''''bold italicized text'''''
+
+<code>code</code>
+
+<s>The world is flat.</s>
+
+# First item
+# Second item
+
+* First item
+* Second item
+
+H<sub>2</sub>O
+
+X<sup>2</sup>
+
+----
+
+[https://www.example.com title]
+
+[[copy edit]]
+
+[[#custom-id|Anchor]]
+
+[[Frog#Locomotion]]
+
+{{slink|Frog#Locomotion}}
+
+[[File:https://www.mickael-martin-nevot.com/_assets/images/logo/sypher-red.jpg|thumb|alt text / Caption]]
+
+{| class="wikitable"
+|+ Titre du tableau
+! Header !! Title
+|-
+| Void || False
+|}
+
+SMB<ref name="note1">a super note.</ref>.
